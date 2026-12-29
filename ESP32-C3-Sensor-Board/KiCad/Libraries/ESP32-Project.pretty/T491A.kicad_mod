@@ -1,0 +1,182 @@
+(footprint "T491A"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "T491A-1")
+	(tags "Capacitor Polarised")
+	(property "Reference" "REF**"
+		(at -1.885 2.91 180)
+		(layer "F.SilkS")
+		(uuid "f7a0e98b-817e-4c9f-9a43-21d5b0652f2d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "T491A"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c1569b23-08ba-484a-8ffe-a0e9663a73c2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "43e041d0-ecf2-4022-a146-42e2aba30634")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Polarized capacitor"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c3d1cab8-4c87-4624-b89c-17576d440f71")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property ki_fp_filters "CP_*")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center -2.66 0)
+		(end -2.66 0.05)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "b4a8e625-94b0-40ec-aad2-7d1df6041722")
+	)
+	(fp_line
+		(start -3.01 -1.8)
+		(end 3.01 -1.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "431ffc93-9834-4bec-b975-eb6c74184691")
+	)
+	(fp_line
+		(start -3.01 1.8)
+		(end -3.01 -1.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d50de573-9a77-4450-b75f-d9db64dfe321")
+	)
+	(fp_line
+		(start 3.01 -1.8)
+		(end 3.01 1.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "eafea5c8-ca71-4810-a8e0-b6bc4aa2cb2c")
+	)
+	(fp_line
+		(start 3.01 1.8)
+		(end -3.01 1.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "64ff5551-f06c-49ee-91e6-14a914dc3c09")
+	)
+	(fp_line
+		(start -1.6 -0.8)
+		(end 1.6 -0.8)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1bd0bc74-0b21-4ae3-98a9-19e6e62a8302")
+	)
+	(fp_line
+		(start -1.6 0.8)
+		(end -1.6 -0.8)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "484cea84-ec46-4749-9737-89e22372f775")
+	)
+	(fp_line
+		(start 1.6 -0.8)
+		(end 1.6 0.8)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "efcfb00b-4e34-411a-8ed0-a80b34acbcbc")
+	)
+	(fp_line
+		(start 1.6 0.8)
+		(end -1.6 0.8)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5f65058e-f686-40a5-af76-0dc01eb59722")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "84e62ed6-2a7c-4239-b3db-bbc8a904e5db")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.31 0 90)
+		(size 1.23 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d855e269-d67f-4321-8b49-b05bc43b47a3")
+	)
+	(pad "2" smd rect
+		(at 1.31 0 90)
+		(size 1.23 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4494c239-8e08-438a-af0a-06e98a2b9b83")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

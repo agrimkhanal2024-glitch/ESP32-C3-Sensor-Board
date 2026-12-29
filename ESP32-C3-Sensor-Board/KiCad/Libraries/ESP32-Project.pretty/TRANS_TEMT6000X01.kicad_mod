@@ -1,0 +1,227 @@
+(footprint "TRANS_TEMT6000X01"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 2.14 1.77 0)
+		(layer "F.SilkS")
+		(uuid "9d13c327-3e58-4e09-a78e-99cef1f656e6")
+		(effects
+			(font
+				(size 0.480705 0.480705)
+				(thickness 0.120176)
+			)
+		)
+	)
+	(property "Value" "TRANS_TEMT6000X01"
+		(at 2.585794 1.597795 0)
+		(layer "F.Fab")
+		(uuid "9d3d2a9f-7de6-4924-b170-0c25cc89ddb2")
+		(effects
+			(font
+				(size 0.48078 0.48078)
+				(thickness 0.120195)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e1ac828c-e16d-4283-a5b9-c3962e17398e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Phototransistors 570nm Top View 1206 (3216 Metric)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b1b3f0c2-1fa0-4503-8c41-2b265711b086")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.82 -1.075)
+		(end 2.075 -1.075)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a4f9c6a4-1239-489b-b4c5-ba78485947e6")
+	)
+	(fp_line
+		(start 2.075 -1.075)
+		(end 2.075 -0.87)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9aa4bdd9-8108-4a3c-8101-4dac56a52bd9")
+	)
+	(fp_line
+		(start 2.075 0.88)
+		(end 2.075 1.075)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "254a94ea-2d66-44f1-9ac9-7839781fa69d")
+	)
+	(fp_line
+		(start 2.075 1.075)
+		(end -0.83 1.075)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "53396f42-b1ba-49bf-a147-7f73c836f0e2")
+	)
+	(fp_circle
+		(center -3 -0.7)
+		(end -2.9 -0.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1a65ce62-c3c0-4de1-bf67-6b0ea71a5003")
+	)
+	(fp_line
+		(start -2.555 -1.325)
+		(end 2.555 -1.325)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bf7b8501-9815-4b5a-8334-c58e609376da")
+	)
+	(fp_line
+		(start -2.555 1.325)
+		(end -2.555 -1.325)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c55a27b9-61c1-4b17-b438-86f4ecec3543")
+	)
+	(fp_line
+		(start 2.555 -1.325)
+		(end 2.555 1.325)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4be7b327-19af-4b88-a6b9-d64e0dbc0230")
+	)
+	(fp_line
+		(start 2.555 1.325)
+		(end -2.555 1.325)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "94022341-9fb1-4e6b-b5ea-e4564aa60f0a")
+	)
+	(fp_line
+		(start -2.075 -1.075)
+		(end 2.075 -1.075)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8ba8107b-7a82-415a-a69a-e9d792867292")
+	)
+	(fp_line
+		(start -2.075 1.075)
+		(end -2.075 -1.075)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c0be16ef-fd91-4079-a4e5-b131a73fc412")
+	)
+	(fp_line
+		(start 2.075 -1.075)
+		(end 2.075 1.075)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b2357d18-010d-4675-a4c4-ec5997c0cac6")
+	)
+	(fp_line
+		(start 2.075 1.075)
+		(end -2.075 1.075)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "506e2562-da63-48f5-a57b-69f759f7b766")
+	)
+	(fp_circle
+		(center -3 -0.7)
+		(end -2.9 -0.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2e5d8a7d-c8c1-44b4-8ec2-0dd534a92ac6")
+	)
+	(pad "1" smd rect
+		(at -1.755 -0.55)
+		(size 1.1 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "07a52d49-67f6-4f97-914a-10566d06688b")
+	)
+	(pad "2" smd rect
+		(at -1.755 0.55)
+		(size 1.1 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "95802c55-ac35-4199-89ea-b97fc2ab4924")
+	)
+	(pad "3" smd rect
+		(at 1.755 0)
+		(size 1.1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "10063bdb-19de-486d-863b-d73dc07a69cb")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Libraries/3D models/TEMT6000X01.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
